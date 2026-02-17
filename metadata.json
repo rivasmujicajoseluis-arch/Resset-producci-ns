@@ -1,0 +1,7 @@
+{
+  "name": "resseTmusicApp Pro",
+  "description": "Estación de trabajo de audio digital (DAW) profesional con grabación multipista, edición de audio avanzada y asistencia de IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
